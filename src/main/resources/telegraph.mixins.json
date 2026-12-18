@@ -1,0 +1,1 @@
+{"client":["LivingEntityRendererMixin"],"compatibilityLevel":"JAVA_21","injectors":{"defaultRequire":1},"minVersion":"0.8","mixins":["MeleeAttackGoalMixin","LeapAtTargetGoalMixin","MeleeAttackBehaviorMixin","RangedBowAttackGoalMixin","RangedCrossbowAttackGoalMixin","RangedAttackGoalMixin","CrossbowAttackBehaviorMixin"],"package":"com.telegraph.mixin","required":true}

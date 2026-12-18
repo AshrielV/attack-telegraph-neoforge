@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "CC BY 4.0 / MIT"
+
+[[mods]]
+modId = "telegraph"
+version = "1.1.0"
+displayName = "Attack Telegraph"
+authors = "Leviathon001 (original), AshrielV (modifications)"
+credits = "Original mod 'Simple attack telegraph' by Leviathon001 (CC BY 4.0): https://www.curseforge.com/minecraft/mc-mods/simple-attack-telegraph — changes were made; modifications by AshrielV under MIT. See NOTICE."
+description = '''
+Mobs briefly flash white and pause before attacking players, so shields and dodging are meaningful.
+Telegraphs melee and leap goals, bow/crossbow/ranged attack goals, and brain-based melee/crossbow behaviors.
+'''
+
+[[mixins]]
+config = "telegraph.mixins.json"
+
+[[dependencies.telegraph]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[21.1.0,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.telegraph]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[1.21.1, 1.22)"
+    ordering = "NONE"
+    side = "BOTH"

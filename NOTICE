@@ -1,0 +1,21 @@
+Attack Telegraph
+================
+
+Original mod: "Simple attack telegraph" by Leviathon001
+https://www.curseforge.com/minecraft/mc-mods/simple-attack-telegraph
+
+The original mod and its code are © Leviathon001 and are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Changes were made to the original work in this derivative version, including
+telegraphs for ranged/bow/crossbow attacks and brain-based melee attacks
+(hoglin/zoglin, warden, piglin/piglin brute), additional configuration options,
+and associated documentation.
+
+Modifications and new code in this derivative version are © AshrielV and are
+licensed under the MIT License (see LICENSE).
+
+Note: the original telegraph-1.0.1.jar metadata stated "All Rights Reserved";
+the author has confirmed on CurseForge that the project is CC BY 4.0 and that
+the jar metadata was not updated.
